@@ -1,6 +1,6 @@
 Welcome to the "Read Mode - Android App" wiki!
 
-Android app useful for changing the light of your cell phone for a better reading experience.
+Android app useful for changing the light of the screen of your cell phone for a better reading experience.
 
 Features:
 * No Ads
